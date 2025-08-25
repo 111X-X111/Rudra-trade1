@@ -20,7 +20,7 @@ from datetime import datetime, date, timedelta, timezone
 import pandas as pd
 import pytz
 import streamlit as st
-from kiteconnect import KiteConnect
+
 
 
 def check_password():
@@ -44,6 +44,7 @@ def check_password():
 # If password wrong → stop app
 if not check_password():
     st.stop()
+from kiteconnect import KiteConnect
 # ====== Config ======
 HISTORICAL_DATA_MINUTES = 40
 OI_CHANGE_INTERVALS_MIN = (5, 10, 15, 30)
